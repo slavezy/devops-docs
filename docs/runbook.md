@@ -14,3 +14,5 @@
 
 ## Восстановление
 [Аварийное восстановление](incidents.md).
+
+[Missing page](missing-page.md)
